@@ -43,7 +43,10 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:9
 .hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
 .ph{background:linear-gradient(135deg,#17324a,#0e2236);border:2px dashed rgba(46,230,197,.4);border-radius:8px;display:flex;align-items:center;justify-content:center;text-align:center;color:#8fb3c2;font-size:13px;font-weight:600;padding:20px}
 .hero .ph{aspect-ratio:4/5}
-.hero-img{aspect-ratio:4/5;border-radius:8px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.45);border:1px solid rgba(46,230,197,.25)}
+.hero-img{position:relative;aspect-ratio:4/5;border-radius:8px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.45);border:1px solid rgba(46,230,197,.25)}
+.hero-cap{position:absolute;left:0;right:0;bottom:0;padding:60px 22px 18px;background:linear-gradient(transparent,rgba(6,17,28,.92));border-left:4px solid var(--gold)}
+.hero-cap b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:26px;letter-spacing:1px;color:#fff;text-transform:uppercase;line-height:1.1}
+.hero-cap span{display:block;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-top:4px}
 .hero-img img{width:100%;height:100%;object-fit:cover;object-position:48% 30%;display:block}
 @media(max-width:860px){.hero-img{aspect-ratio:4/3}}
 @media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero .ph{aspect-ratio:16/10}}
@@ -209,7 +212,7 @@ footer a{color:#c8d3dc;text-decoration:none}
 <a class="btn btn-ghost" href="#programs">See programs</a>
 </div>
 </div>
-<div class="hero-img"><img src="assets/hero-brad-athlete.jpg" alt="Brad Davidson with an athlete he trains"></div>
+<div class="hero-img"><img src="assets/hero-brad-athlete.jpg" alt="Brad Davidson with Garett Bolles, All-Pro left tackle for the Denver Broncos"><div class="hero-cap"><b>Garett Bolles</b><span>All-Pro Left Tackle, Denver Broncos</span></div></div>
 </div></header>
 
 <div class="proof"><div class="wrap">
