@@ -141,6 +141,19 @@ h2.display{font-size:clamp(34px,4.5vw,52px);margin:10px 0 16px;color:var(--navy)
 .champ{background:linear-gradient(120deg,rgba(237,189,77,.18),rgba(237,189,77,.04));border-color:rgba(237,189,77,.35)}
 .champ b{font-family:Anton,sans-serif;font-weight:400;font-size:34px;color:var(--gold);display:block;line-height:1.1}
 
+
+/* gallery */
+.gallery{padding:80px 0;background:#fff}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,360px));justify-content:center;gap:22px;margin-top:36px}
+.gal figure{margin:0;position:relative;border-radius:10px;overflow:hidden;box-shadow:0 14px 34px rgba(11,27,43,.18);aspect-ratio:3/4}
+.gal figure img{width:100%;height:100%;object-fit:cover;display:block}
+.gal figure.wide{grid-column:span 2;aspect-ratio:auto}
+.gal figure .hero-cap b{font-size:22px}
+.gal .one{max-width:520px;margin:36px auto 0;display:block}
+.caps2{display:flex;justify-content:space-between;gap:12px}
+.caps2>div{flex:1}.caps2>div:last-child{text-align:right}
+@media(max-width:700px){.gal figure.wide{grid-column:auto}}
+
 /* how */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px;counter-reset:s}
 .step{position:relative;padding-top:56px}
@@ -351,6 +364,14 @@ footer a{color:#c8d3dc;text-decoration:none}
 <div class="box one"><h4>HIGH SCHOOL CONSULTING</h4><ul>
 <li>Mater Dei</li><li>Mission Viejo</li><li>Tustin</li>
 </ul></div>
+</div>
+</div></section>
+
+<section class="gallery" id="gallery"><div class="wrap">
+<div class="center"><div class="eyebrow">In the weight room</div><h2 class="display">Where the work gets done</h2></div>
+<div class="gal">
+<figure><img src="assets/bolles-redman.jpg" alt="Brad Davidson with Garett Bolles and Mark Redman in the gym" style="object-position:50% 40%">
+<div class="hero-cap caps2"><div><b>Garett Bolles</b><span>All-Pro LT · Denver Broncos</span></div><div><b>Mark Redman</b><span>TE · Green Bay Packers</span></div></div></figure>
 </div>
 </div></section>
 
