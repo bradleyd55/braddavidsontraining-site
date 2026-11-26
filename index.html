@@ -154,6 +154,18 @@ h2.display{font-size:clamp(34px,4.5vw,52px);margin:10px 0 16px;color:var(--navy)
 .caps2>div{flex:1}.caps2>div:last-child{text-align:right}
 @media(max-width:700px){.gal figure.wide{grid-column:auto}}
 
+
+/* family */
+.family{background:var(--soft);padding:80px 0}
+.kids{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px}
+.kid{background:#fff;border-radius:12px;padding:16px;box-shadow:0 10px 28px rgba(11,27,43,.1)}
+.kid .pics{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kid .pics div{aspect-ratio:3/4;border-radius:8px;overflow:hidden}
+.kid .pics img{width:100%;height:100%;object-fit:cover;display:block}
+.kid h3{font-family:Anton,sans-serif;font-weight:400;font-size:26px;letter-spacing:.5px;color:var(--navy);margin:14px 4px 0;text-transform:uppercase}
+.kid p{margin:2px 4px 4px;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--teal)}
+@media(max-width:760px){.kids{grid-template-columns:1fr}}
+
 /* how */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px;counter-reset:s}
 .step{position:relative;padding-top:56px}
@@ -376,6 +388,21 @@ footer a{color:#c8d3dc;text-decoration:none}
 <div class="hero-cap"><b>Kalil · Baker · Beadles</b><span>NFL Offensive Linemen</span></div></figure>
 <figure><img src="assets/aaron-hicks.jpg" alt="Aaron Hicks, center fielder for the New York Yankees, doing a heavy single-arm dumbbell row" style="object-position:50% 40%">
 <div class="hero-cap"><b>Aaron Hicks</b><span>CF · New York Yankees</span></div></figure>
+</div>
+</div></section>
+
+<section class="family" id="family"><div class="wrap">
+<div class="center"><div class="eyebrow">Family</div><h2 class="display">The same system I train my own children with</h2>
+<p class="sub">Everything on this page is what I do with my own kids. If it's good enough for them, it's good enough for yours.</p></div>
+<div class="kids">
+<div class="kid"><div class="pics">
+<div><img src="assets/isabel-headshot.jpg" alt="Isabel Davidson, Costa Mesa High School volleyball, team photo" style="object-position:50% 20%"></div>
+<div><img src="assets/isabel-action.jpg" alt="Isabel Davidson setting the ball at the net" style="object-position:50% 50%"></div>
+</div><h3>Isabel</h3><p>Costa Mesa High School Volleyball</p></div>
+<div class="kid"><div class="pics">
+<div><img src="assets/gavin-headshot.jpg" alt="Gavin Davidson, OC Trojans football" style="object-position:50% 20%"></div>
+<div><img src="assets/gavin-action.jpg" alt="Gavin Davidson making a catch for the OC Trojans" style="object-position:40% 35%"></div>
+</div><h3>Gavin</h3><p>OC Trojans Football</p></div>
 </div>
 </div></section>
 
