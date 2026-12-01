@@ -202,9 +202,14 @@ details p{margin:12px 0 0;color:var(--grey)}
 .apply h2.display{color:#fff}
 .apply p{color:#b8c6d1}
 form{background:#fff;border-radius:10px;padding:30px;color:var(--ink)}
-.gform{background:#fff;border-radius:10px;padding:10px;color:var(--ink)}
-.gform iframe{width:100%;height:1150px;border:0;display:block}
-.gform .fine a{color:var(--teal)}
+.gform{background:#fff;border-radius:10px;padding:30px;color:var(--ink)}
+.gform .gf-title{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:30px;line-height:1.1;color:var(--navy);text-transform:uppercase}
+.gform .gf-sub{color:var(--grey);margin:8px 0 14px}
+.gform .gf-list{list-style:none;padding:0;margin:0 0 6px}
+.gform .gf-list li{position:relative;padding:9px 0 9px 22px;border-bottom:1px solid #e6eaee;font-size:15px}
+.gform .gf-list li:before{content:"";position:absolute;left:4px;top:16px;width:9px;height:9px;background:var(--teal);transform:rotate(45deg)}
+.gform .btn{width:100%;margin-top:20px;font-size:15px;text-align:center}
+.gform .fine{margin-top:12px}
 label{display:block;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--navy);margin:14px 0 6px}
 input,select,textarea{width:100%;padding:12px 13px;border:1.5px solid var(--line);border-radius:6px;font:inherit;font-size:15px;background:#fff}
 input:focus,select:focus,textarea:focus{outline:none;border-color:var(--teal)}
@@ -451,12 +456,21 @@ footer a{color:#c8d3dc;text-decoration:none}
 <div>
 <div class="eyebrow" style="color:var(--aqua)">Apply</div>
 <h2 class="display">Ready to get to work?</h2>
-<p>Spots are limited so every athlete gets real coaching. The application takes about 5 minutes. I read every one personally and reach out within two business days to set up your first call.</p>
+<p>Spots are limited so every athlete gets real coaching. Tell me about yourself in a short application. I read every one personally and reach out within two business days to set up your first call.</p>
 <p style="margin-top:28px"><b style="color:#fff">Brad Davidson</b><br>949.230.1374<br><a href="mailto:Brad@BradDavidson.com" style="color:var(--aqua)">Brad@BradDavidson.com</a><br>The Weight Room · Costa Mesa, CA</p>
 </div>
 <div class="gform">
-<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfD4A36QazYNlJHmRF0zfwUmz49AQBk2KKkv60daEU-6rtgNg/viewform?embedded=true" title="Apply to train with Brad Davidson" loading="lazy">Loading…</iframe>
-<div class="fine" style="padding:12px 4px 0">Form not loading? <a href="https://docs.google.com/forms/d/e/1FAIpQLSfD4A36QazYNlJHmRF0zfwUmz49AQBk2KKkv60daEU-6rtgNg/viewform" target="_blank" rel="noopener">Open the application in a new tab</a>. Parents: please apply on behalf of athletes under 18.</div>
+<b class="gf-title">Apply to train with Brad</b>
+<p class="gf-sub">About 5 minutes. Pick your program inside the application.</p>
+<ul class="gf-list">
+<li>About you or your athlete</li>
+<li>The program you want: 1:1, online training, nutrition or Train + Fuel</li>
+<li>Your goals for the season</li>
+<li>Training history and injuries</li>
+<li>Schedule and start date</li>
+</ul>
+<a class="btn btn-gold" href="https://docs.google.com/forms/d/e/1FAIpQLSfD4A36QazYNlJHmRF0zfwUmz49AQBk2KKkv60daEU-6rtgNg/viewform" target="_blank" rel="noopener">Start your application</a>
+<div class="fine">Opens in a new tab. Parents: please apply on behalf of athletes under 18.</div>
 </div>
 </div></section>
 
