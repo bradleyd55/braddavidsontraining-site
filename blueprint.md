@@ -12,6 +12,8 @@ The 7 rules I use with athletes from youth sports to the NFL, plus the exact fir
 
 [Get your Readiness Score](https://www.braddavidsontraining.com/blueprint#score) Print / save as PDF
 
+🔊 Tap for sound
+
 Start here
 
 ## Your Athlete Readiness Score
