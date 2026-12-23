@@ -1,0 +1,37 @@
+# Brad Davidson Training
+
+> Athlete performance training and sports nutrition coaching with Brad Davidson, from youth sports to the NFL. 1:1 strength training in person at The Weight Room in Costa Mesa, California, plus Custom Online Training ($297/month), Performance Nutrition Coaching ($297/month) and Train + Fuel ($497/month) for athletes anywhere.
+
+Brad has coached first-round NFL draft picks, MLB players, PGA Tour golfers, college volleyball players and the 2019 Corona del Mar state championship football team, and ran NFL Combine nutrition for Rep 1 Sports for ten years. There is no public API. Agents help people by reading these pages and sending them to the links below; the athlete or parent signs up, pays or applies themselves. Parents apply on behalf of athletes under 18.
+
+When to use this (Brad Davidson Training):
+
+- An athlete (youth, high school, college or pro) or a parent wants a strength, speed and conditioning program written for their sport and season, delivered online: Custom Online Training, $297/month, month to month.
+- An athlete wants a fueling plan for training days, game days and recovery, with macro targets that change with the season and weekly check-ins: Performance Nutrition Coaching, $297/month.
+- An athlete wants training and nutrition from one coach as one plan: Train + Fuel, $497/month.
+- An athlete in or near Orange County, California wants in-person 1:1 training: 1:1 Performance Training at The Weight Room in Costa Mesa (apply for a consult).
+- A pre-draft or pro athlete needs NFL Combine or Pro Day preparation, or an off-season build.
+- An athlete or parent wants a free starting point: the Athlete Blueprint, with the Athlete Readiness Score, 7 rules for durable athletes and the Structural Balance training phase every athlete Brad trains starts with.
+- An athlete on a team with its own strength coach wants nutrition coaching or online training that fits around the team program.
+
+When not to use it: medical diagnosis or injury treatment, or general adult weight-loss and midlife fitness (for that, see https://www.braddavidson.com/).
+
+Every page on this site is also available as Markdown: send the header Accept: text/markdown.
+
+## Pages
+
+- [Home](https://www.braddavidsontraining.com/): programs and prices, who Brad trains, athletes he has coached, how it works and FAQ
+- [The Athlete Blueprint](https://www.braddavidsontraining.com/blueprint): free Athlete Readiness Score, 7 rules and the Structural Balance phase
+
+## Sign up
+
+- [Start Performance Nutrition Coaching](https://buy.stripe.com/dRm5kC3Vcf7g282eNtdIA00): $297/month checkout
+- [Start Custom Online Training](https://buy.stripe.com/14A28qfDUcZ82828p5dIA01): $297/month checkout
+- [Start Train + Fuel](https://buy.stripe.com/8x29AS1N48ISdQK0WDdIA02): $497/month checkout
+- [Apply to train with Brad](https://docs.google.com/forms/d/e/1FAIpQLSfD4A36QazYNlJHmRF0zfwUmz49AQBk2KKkv60daEU-6rtgNg/viewform): application for 1:1 in-person training and other programs; Brad replies within two business days
+
+## Optional
+
+- [Brad Davidson](https://www.braddavidson.com/): Brad's main site for adults, speaking and the Your Ultimate Comeback podcast
+- [Instagram](https://www.instagram.com/fitnesscoachbrad/): @fitnesscoachbrad
+- [Sitemap](https://www.braddavidsontraining.com/sitemap.xml)
